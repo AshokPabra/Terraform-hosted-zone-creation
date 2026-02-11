@@ -1,0 +1,38 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+# *.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Sensitive data exports
+*-zone-export.json
+records-backup.json
+records-to-migrate.json
+change-batch.json
+source-records.json
+dest-records.json
+
+# AWS credentials
+.aws/
+*.pem
+*.key
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup

@@ -1,0 +1,15 @@
+# Example variables for destination account
+# Copy this file to terraform.tfvars and fill in your values
+
+domain_name = "example.com"
+profile     = "dest-prod"
+region      = "us-east-1"
+
+comment = "Migrated hosted zone from source account on YYYY-MM-DD"
+
+tags = {
+  Environment = "production"
+  ManagedBy   = "Terraform"
+  Purpose     = "MigratedFromSourceAccount"
+  MigrationDate = "YYYY-MM-DD"
+}
